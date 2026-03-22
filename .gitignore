@@ -1,2 +1,18 @@
 REQUIREMENTS.md
 plan.md
+
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# local env files
+.env
+.env.local
+.env.*.local
+
+# editor
+.DS_Store
+.vscode/
+.idea/
